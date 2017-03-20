@@ -1,4 +1,4 @@
-1.  cREATE A 7-BIT COUNTER IN ASSEMBL7Y
+1.  Create a 3 Bit Counter in Assembly
 
 
 2.  CREATE A PUSHBUTTON ra4 FOR BUZZER IN C
