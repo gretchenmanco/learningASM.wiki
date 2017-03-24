@@ -24,4 +24,8 @@ The following occurs whenever an Interrupt is Triggered:
 *  Restore the context
 * Return to main program
 
-utilizing C for our interrupt examples
+
+Necc instruction:   ei();     // This is like flipping the master switch to enable interrupt!!
+
+
+[utilizing C for our interrupt examples]
